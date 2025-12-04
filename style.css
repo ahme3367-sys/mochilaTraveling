@@ -1,0 +1,252 @@
+/* --- CONFIGURACIÓN GENERAL --- */
+:root {
+    --bg-gradient: linear-gradient(135deg, #F0F4F8 0%, #D9E2EC 100%);
+    --primary-blue: #007AFF;
+    --accent-pastel: #E3F2FD;
+    --text-dark: #102A43;
+    --text-light: #627D98;
+    --card-bg: #FFFFFF;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg-gradient);
+    margin: 0;
+    color: var(--text-dark);
+    min-height: 100vh;
+}
+
+/* --- HERO SECTION (ENCABEZADO) --- */
+.hero-section {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    box-shadow: var(--shadow);
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    color: var(--primary-blue);
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    color: var(--text-light);
+    margin-bottom: 30px;
+}
+
+/* --- BUSCADOR --- */
+.search-bar-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#searchInput {
+    flex-grow: 1;
+    padding: 15px 20px;
+    border: 2px solid var(--accent-pastel);
+    border-radius: 50px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#searchInput:focus {
+    border-color: var(--primary-blue);
+}
+
+#searchButton {
+    padding: 15px 30px;
+    background-color: var(--primary-blue);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#searchButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 122, 255, 0.3);
+}
+
+/* --- NAVEGACIÓN --- */
+.app-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.category-nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.nav-btn {
+    background: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: var(--text-light);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.nav-btn:hover, .nav-btn.active {
+    background-color: var(--primary-blue);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* --- TARJETAS DE RESULTADOS --- */
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s;
+    border-left: 5px solid var(--primary-blue);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.2rem;
+}
+
+.card p {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    margin: 0 0 15px 0;
+}
+
+.card-tags {
+    margin-bottom: 15px;
+}
+
+.tag {
+    font-size: 0.75rem;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.tag.live { background: #ffebee; color: #c62828; }
+.tag.tipico { background: #e8f5e9; color: #2e7d32; }
+.tag.top { background: #fff8e1; color: #f57f17; }
+
+.add-btn {
+    background-color: var(--accent-pastel);
+    color: var(--primary-blue);
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s;
+}
+
+.add-btn:hover {
+    background-color: #d0e6f9;
+}
+
+.empty-state {
+    text-align: center;
+    grid-column: 1 / -1;
+    color: var(--text-light);
+    margin-top: 50px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    color: var(--text-light);
+    font-size: 0.8rem;
+}
+
+/* --- HERO SECTION (CONTENEDOR PRINCIPAL) --- */
+.hero-section {
+    position: relative; /* Vital: Esto define los límites para la imagen absoluta */
+    width: 100%;
+    height: 500px; 
+    display: flex;            
+    align-items: center;       
+    justify-content: center;   
+    overflow: hidden;          
+    
+    
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 0; /* Quitamos padding porque usamos flexbox para centrar */
+}
+
+/* --- TU CLASE: LA IMAGEN DE FONDO --- */
+.mochilas-picture {
+    position: absolute; /* Se sale del flujo normal para irse al fondo */
+    top: 0;
+    left: 0;
+    width: 100%;  /* Ocupa todo el ancho */
+    height: 100%; /* Ocupa toda la altura */
+    object-fit: cover; /* Ajuste inteligente: recorta la imagen sin deformarla */
+    z-index: 0; /* Nivel 0: AL FONDO */
+}
+
+/* --- EL CONTENIDO (TEXTO Y BUSCADOR) --- */
+.hero-content {
+    position: relative; /* Posición relativa para aceptar z-index */
+    z-index: 1; /* Nivel 1: ENCIMA de la imagen */
+    
+    max-width: 700px;
+    width: 90%; /* Para que no toque los bordes en móviles */
+    
+    /* Fondo blanco semitransparente (Cristal) para que se lean las letras */
+    background-color: rgba(255, 255, 255, 0.85); 
+    backdrop-filter: blur(5px); /* Difumina la imagen detrás del texto */
+    
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* Ajustes de texto para asegurar legibilidad */
+.hero-content h1 {
+    font-size: 2.5rem;
+    color: #007AFF;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.hero-content p {
+    color: #333;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}

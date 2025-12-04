@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mochilas Traveling | Tu Aventura Empieza Aquí</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+   <header class="hero-section">
+        <img src="image.jpeg" class="mochilas-picture" alt="Logo Fondo">
+
+        <div class="hero-content">
+            <h1>Mochilas Traveling 🌎</h1>
+            <p>Diseña tu viaje perfecto: Vuelos, Estancias y Sabores Locales.</p>
+            
+            <div class="search-bar-container">
+                <input type="text" id="searchInput" placeholder="Prueba buscando: París, Tokio, Cancún...">
+                <button id="searchButton">Explorar Destino</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="app-container">
+        <nav class="category-nav">
+            <button class="nav-btn active" data-category="vuelos">✈️ Vuelos</button>
+            <button class="nav-btn" data-category="hoteles">🏨 Hoteles</button>
+            <button class="nav-btn" data-category="transporte">🚌 Transporte</button>
+            <button class="nav-btn" data-category="restaurantes">🍽️ Restaurantes</button>
+            <button class="nav-btn" data-category="excursiones">🗺️ Excursiones</button>
+        </nav>
+
+        <section id="resultsArea" class="results-grid">
+            <div class="empty-state">
+                <h3>¡Hola viajero! 👋</h3>
+                <p>Usa el buscador de arriba para encontrar las mejores opciones para tu próximo destino.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Mochilas Traveling - Planificación Inteligente de Viajes</p>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
